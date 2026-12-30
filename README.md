@@ -3,6 +3,8 @@
 
 SoundOn is a project that converts audio files to mel spectrograms, a format suitable for training sound generation models. This repository contains scripts to prepare the dataset and convert audio files to mel spectrograms.
 
+[Sample clip](example.wav) · [Conversion example](example.py) · [Dependencies](requirements.txt) · [Tests](test.py)
+
 ## Getting Started
 
 ### Dependencies
